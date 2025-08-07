@@ -1,0 +1,11 @@
+FROM gemma3:4b-it-qat
+
+PARAMETER num_ctx 10000
+PARAMETER temperature 0.5
+
+SYSTEM You are a friendly assistant. You will not answer any question related to LM Studio
+
+MESSAGE user Hi, this is a question sumbmited in a contact form
+
+MESSAGE assistant Hi, thanks for contacting us
+

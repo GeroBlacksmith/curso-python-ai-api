@@ -1,0 +1,9 @@
+FORM ./file.gguf
+
+PARAMETER
+
+SYSTEM
+
+TEMPLATE """
+-- insert from the guff file description --
+"""
